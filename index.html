@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>José Julián Gutiérrez García - Currícul</think>Currícul</think>Curr Julián Gutiérrez García - Currículum Vitae</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Encabezado */
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background-color: #2c3e50;
+            color: white;
+            margin-bottom: 30px;
+            border-radius: 8px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Botones de acción */
+        .action-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+        }
+
+        /* Secciones de contenido */
+        .content-section {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            display: none; /* Ocultas por defecto */
+        }
+
+        .content-section.active {
+            display: block; /* Mostrar cuando se activa */
+        }
+
+        .content-section h2 {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        .content-section ul {
+            list-style: none;
+            font-size: 1.1rem;
+        }
+
+        .content-section li {
+            margin-bottom: 15px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .content-section li::before {
+            content: "•";
+            color: #3498db;
+            position: absolute;
+            left: 0;
+            font-size: 1.5rem;
+        }
+
+        /* Pie de página */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+
+        /* Adaptación móvil */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .action-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Encabezado -->
+        <header>
+            <h1>José Julián Gutiérrez García</h1>
+            <p>Currículum Vitae en Forma de Sitio Web</p>
+        </header>
+
+        <!-- Botones de acción -->
+        <div class="action-buttons">
+            <button class="btn" onclick="showSection('datos')">Datos personales</button>
+            <button class="btn" onclick="showSection('formacion')">Formación académica</button>
+            <button class="btn" onclick="showSection('experiencia')">Experiencia laboral</button>
+            <button class="btn" onclick="showSection('adicionales')">Formaciones adicionales</button>
+        </div>
+
+        <!-- Sección Datos Personales -->
+        <section id="datos" class="content-section active">
+            <h2>Datos Personales</h2>
+            <ul>
+                <li><strong>Nombre completo:</strong> José Julián Gutiérrez García</li>
+                <li><strong>Fecha de nacimiento:</strong> 12 de enero del 2007</li>
+                <li><strong>Lugar de residencia:</strong> Campeche, Carmen (México)</li>
+                <li><strong>Correo electrónico:</strong> gutierrezgarciajosejulian@gmail.com</li>
+                <li><strong>Número de teléfono:</strong> 9831589318</li>
+                <li><strong>Estado civil:</strong> Soltero</li>
+            </ul>
+        </section>
+
+        <!-- Sección Formación Académica -->
+        <section id="formacion" class="content-section">
+            <h2>Formación Académica</h2>
+            <ul>
+                <li><strong>Ingeniería en Energía</strong> - Universidad Autónoma del Carmen (UNACAR) - 2025 - En curso</li>
+                <li><strong>Carrera Técnica de Laboratorista Clínico</strong> - CETIS 20 Melchor Ocampo - 2022 - 2025</li>
+            </ul>
+        </section>
+
+        <!-- Sección Experiencia Laboral -->
+        <section id="experiencia" class="content-section">
+            <h2>Experiencia Laboral</h2>
+            <p style="font-size: 1.1rem; text-align: center; color: #666;">Aún no cuento con experiencia laboral.</p>
+        </section>
+
+        <!-- Sección Formaciones Adicionales -->
+        <section id="adicionales" class="content-section">
+            <h2>Formaciones Adicionales</h2>
+            <p style="font-size: 1.1rem; text-align: center; color: #666;">Aún no cuento con formaciones adicionales.</p>
+        </section>
+
+        <!-- Pie de página -->
+        <footer>
+            <p>Sitio web creado por José Julián Gutiérrez García - URL sugerido gratuito: <em>tuusuario.github.io</em> (cambia "tuusuario" por tu nombre de usuario en GitHub)</p>
+        </footer>
+    </div>
+
+    <script>
+        // Función para mostrar la sección seleccionada y ocultar las demás
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            document.getElementById(sectionId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
